@@ -1,0 +1,88 @@
+INSURANCE ELIGIBILITY & BILLING FAQ
+=====================================
+(Synthetic document — no real patient data)
+
+GENERAL ELIGIBILITY
+-------------------
+
+Q: How do I know if my insurance is accepted?
+A: Our facility accepts most major commercial insurance plans, Medicare, and Medicaid.
+   You can verify in-network status by calling the number on the back of your insurance card
+   or checking our online provider directory.
+
+Q: What does "in-network" mean?
+A: In-network providers have a contract with your insurer to provide services at pre-negotiated
+   rates. Using in-network providers generally means lower out-of-pocket costs for you.
+
+Q: What if my provider is out-of-network?
+A: You may still receive care, but your out-of-pocket costs could be significantly higher.
+   Some plans do not cover out-of-network care at all. Check your plan's Summary of Benefits
+   and Coverage (SBC) before scheduling.
+
+Q: Do I need a referral to see a specialist?
+A: This depends on your insurance plan type:
+   - HMO plans typically require a referral from your PCP before seeing a specialist.
+   - PPO plans generally allow you to self-refer to in-network specialists.
+   - EPO plans allow self-referrals but only within the network.
+   Always confirm with your insurer before scheduling a specialist appointment.
+
+CO-PAYS, DEDUCTIBLES & CO-INSURANCE
+-------------------------------------
+
+Q: What is a co-pay?
+A: A co-pay is a fixed dollar amount you pay for a covered service at the time of your visit.
+   Common co-pays: Primary Care $20–$40, Specialist $40–$60, Urgent Care $50–$75.
+
+Q: What is a deductible?
+A: Your deductible is the amount you must pay out of pocket each year before your insurance
+   begins paying for covered services (excluding services that are covered before the deductible,
+   such as preventive care under most ACA-compliant plans).
+
+Q: What is co-insurance?
+A: After meeting your deductible, co-insurance is the percentage of costs you share with your
+   insurer. For example, with 80/20 co-insurance, your insurer pays 80% and you pay 20%.
+
+Q: Is there an out-of-pocket maximum?
+A: Yes. Once you reach your plan's out-of-pocket maximum, your insurer covers 100% of
+   in-network covered costs for the remainder of the plan year. The ACA sets annual limits
+   on out-of-pocket maximums for qualifying health plans.
+
+BILLING & CLAIMS
+-----------------
+
+Q: When will I receive my bill?
+A: Bills are typically sent within 30 days of your visit, after claims have been submitted
+   to and processed by your insurer.
+
+Q: What if my claim is denied?
+A: You have the right to appeal a denied claim. Contact your insurer's member services to
+   understand the reason for denial and begin the appeals process. Our billing team can
+   assist with clinical documentation if needed.
+
+Q: Can I set up a payment plan?
+A: Yes. Our billing department offers interest-free payment plans for balances over $200.
+   Contact billing within 30 days of receiving your statement to arrange a plan.
+
+Q: What is an Explanation of Benefits (EOB)?
+A: An EOB is a statement from your insurer explaining what was billed, what was covered,
+   what adjustments were made, and what you owe. It is not a bill — a separate bill will
+   come from our facility.
+
+PRIOR AUTHORISATION
+--------------------
+
+Q: What services require prior authorisation?
+A: Many non-emergency specialist visits, elective procedures, advanced imaging (MRI, CT),
+   and certain medications require prior authorisation from your insurer.
+   Our scheduling team will initiate the prior authorisation process when required.
+
+Q: How long does prior authorisation take?
+A: Standard authorisations typically take 3–5 business days. Urgent authorisations
+   may be processed within 24–72 hours. Do not schedule a procedure until authorisation
+   is confirmed to avoid unexpected out-of-pocket costs.
+
+PREVENTIVE CARE
+---------------
+Most ACA-compliant health plans cover a set of preventive services at no cost-sharing,
+including annual wellness exams, vaccinations, and certain cancer screenings.
+Contact your insurer to confirm which preventive services are covered at $0 cost.

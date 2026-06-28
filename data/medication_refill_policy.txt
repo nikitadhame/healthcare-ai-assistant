@@ -1,0 +1,83 @@
+MEDICATION REFILL POLICY
+=========================
+(Synthetic document — no real patient data)
+
+PURPOSE
+-------
+This policy describes the process and requirements for requesting prescription medication
+refills, including timelines, eligibility, and restrictions.
+
+ELIGIBLE MEDICATIONS FOR REFILL
+---------------------------------
+The following categories of medications are eligible for refill requests:
+- Chronic condition medications (e.g., blood pressure, diabetes, thyroid, cholesterol)
+- Mental health medications, subject to prescriber approval
+- Preventive medications (e.g., statins, aspirin therapy)
+- Non-controlled pain management medications
+
+MEDICATIONS THAT REQUIRE AN IN-PERSON VISIT FOR REFILL
+--------------------------------------------------------
+The following require a new clinical evaluation before a refill can be authorised:
+- Controlled substances (Schedule II–IV narcotics, benzodiazepines, stimulants)
+- Medications requiring routine lab monitoring (e.g., warfarin, lithium, methotrexate)
+- Any medication not refilled in the past 12 months
+- New symptom development that may change the treatment plan
+
+HOW TO REQUEST A REFILL
+------------------------
+Patients may request refills through the following channels:
+
+1. Patient Portal (Preferred):
+   - Log in to the patient portal and navigate to "Medication Requests."
+   - Select the medication, dose, and preferred pharmacy.
+   - Allow 2–3 business days for processing.
+
+2. Phone:
+   - Call the clinic's prescription line during business hours.
+   - Have your medication name, dose, and pharmacy on hand.
+   - Allow 2–3 business days for processing.
+
+3. Pharmacy Fax Request:
+   - Your pharmacy may send a fax refill request directly to our clinic.
+   - We process pharmacy fax requests within 3–5 business days.
+
+4. Telehealth Visit:
+   - Medication refill requests may be reviewed during telehealth visits provided
+     the medication was previously prescribed by the treating physician and does not
+     require an in-person evaluation (see restrictions above).
+
+REFILL TIMELINES
+-----------------
+- Standard refill requests: Processed within 2–3 business days.
+- Urgent refill requests (patient running out in < 48 hours): Contact the clinic by phone
+  and explain the urgency. Same-day or next-day processing may be possible but is not guaranteed.
+- Emergency supply: If you are out of a critical medication over a weekend or holiday,
+  a pharmacy may provide an emergency supply of up to a 72-hour supply pending prescriber review.
+
+QUANTITY LIMITS
+---------------
+- Standard refills are dispensed per the provider's directions (typically 30- or 90-day supply).
+- Early refills (requesting before 75% of the supply is used) may be denied by the pharmacy
+  or insurer except in specific circumstances (travel, change of pharmacy, dose adjustment).
+- Controlled substances are subject to state prescription monitoring programme (PMP) rules
+  and cannot be refilled early in most states.
+
+WHEN REFILLS MAY BE DENIED
+---------------------------
+A refill request may be denied if:
+- The prescription has expired (most prescriptions expire after 1 year or a set number of fills).
+- Lab work or follow-up visits required for safe continued use are overdue.
+- The patient has not been seen by the prescribing provider in over 12 months.
+- Concerns about medication safety, interaction, or misuse are noted in the record.
+
+TRANSFERS & CHANGE OF PHARMACY
+--------------------------------
+To transfer a prescription to a new pharmacy, contact your current pharmacy directly.
+For controlled substances, transfers are restricted by law — the original pharmacy must release
+the prescription, and some states do not allow controlled substance transfers at all.
+
+TRAVEL SUPPLY
+--------------
+Patients travelling internationally for more than 30 days may request an extended supply
+(up to 90 days) for eligible medications. Submit the request at least 2 weeks before departure
+with documentation of travel dates.

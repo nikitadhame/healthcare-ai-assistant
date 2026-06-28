@@ -1,0 +1,100 @@
+HIPAA PRIVACY GUIDELINES — PATIENT RIGHTS & DATA HANDLING
+===========================================================
+(Synthetic document — no real patient data)
+
+OVERVIEW
+--------
+The Health Insurance Portability and Accountability Act (HIPAA) establishes national standards
+to protect individuals' medical records and other individually identifiable health information
+(collectively called Protected Health Information, or PHI).
+
+This document summarises your rights as a patient and describes how we handle your information.
+
+WHAT IS PROTECTED HEALTH INFORMATION (PHI)?
+--------------------------------------------
+PHI includes any information that can be used to identify you and relates to:
+- Your past, present, or future physical or mental health condition
+- The provision of healthcare to you
+- Past, present, or future payment for your healthcare
+
+PHI includes names, dates (other than year), geographic data smaller than state, phone/fax
+numbers, email addresses, Social Security numbers, medical record numbers, account numbers,
+IP addresses, device identifiers, full-face photographs, and biometric identifiers.
+
+YOUR RIGHTS UNDER HIPAA
+------------------------
+
+1. Right to Access Your PHI
+   You have the right to inspect and obtain a copy of your medical records.
+   Requests must be fulfilled within 30 days (or 60 days with written notice of delay).
+   We may charge a reasonable, cost-based fee for copies.
+
+2. Right to Amend Your PHI
+   If you believe information in your record is incorrect or incomplete, you may request
+   an amendment. We must respond within 60 days. We may deny the request with explanation
+   if we determine the record is accurate and complete.
+
+3. Right to an Accounting of Disclosures
+   You may request a list of disclosures of your PHI made in the past six years (excluding
+   disclosures for treatment, payment, or healthcare operations).
+
+4. Right to Request Restrictions
+   You may request that we limit how we use or disclose your PHI. We are not required to
+   agree, but if we do, we are bound by the restriction.
+
+5. Right to Confidential Communications
+   You may request that we communicate with you through specific means or at a specific
+   location (e.g., only by email, or only at your work address).
+
+6. Right to Receive a Notice of Privacy Practices (NPP)
+   We must provide you with an NPP describing how we use and disclose your PHI, your rights,
+   and our obligations. You will be asked to sign an acknowledgement of receipt.
+
+7. Right to File a Complaint
+   If you believe your privacy rights have been violated, you may file a complaint with our
+   Privacy Officer or with the U.S. Department of Health and Human Services (HHS).
+   No retaliation will occur for filing a complaint in good faith.
+
+HOW WE USE AND DISCLOSE YOUR PHI
+----------------------------------
+We use and disclose PHI for the following purposes without your authorisation:
+- Treatment: Sharing information with physicians, nurses, and other treating providers.
+- Payment: Submitting claims, verifying coverage, and collecting payment.
+- Healthcare Operations: Quality improvement, staff training, audits, and accreditation.
+
+We may also disclose PHI without authorisation in certain situations required or permitted
+by law, including:
+- Public health reporting (e.g., infectious disease surveillance)
+- Reporting suspected abuse or neglect
+- Court orders or law enforcement requirements
+- Serious threat to health or safety of a person or the public
+
+For all other disclosures, we require your written authorisation, which you may revoke at
+any time.
+
+MINIMUM NECESSARY STANDARD
+----------------------------
+We make reasonable efforts to use, disclose, and request only the minimum amount of PHI
+necessary to accomplish the intended purpose.
+
+SAFEGUARDS
+----------
+We implement administrative, physical, and technical safeguards to protect PHI, including:
+- Encrypted electronic health records (EHR)
+- Role-based access controls
+- Audit logs of all PHI access
+- Staff training on HIPAA compliance
+- Business Associate Agreements (BAAs) with all vendors who handle PHI
+
+BREACH NOTIFICATION
+--------------------
+In the event of a breach of unsecured PHI, we will notify affected individuals within
+60 days of discovery. If the breach affects 500 or more individuals, we will also notify
+HHS and prominent media outlets in the affected state.
+
+CONTACT OUR PRIVACY OFFICER
+-----------------------------
+For questions, concerns, or to submit a formal complaint, contact:
+  Privacy Officer, Healthcare Facility
+  [Address redacted — synthetic document]
+  privacy@example-healthcare.org

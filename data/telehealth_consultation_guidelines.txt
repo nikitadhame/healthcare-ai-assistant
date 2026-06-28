@@ -1,0 +1,107 @@
+TELEHEALTH CONSULTATION GUIDELINES
+=====================================
+(Synthetic document — no real patient data)
+
+OVERVIEW
+--------
+Telehealth (also called telemedicine or virtual care) allows patients to consult with
+healthcare providers via secure video or phone, without travelling to a clinic.
+This document covers eligibility, technical requirements, what to expect, and limitations.
+
+ELIGIBLE CONDITIONS FOR TELEHEALTH
+------------------------------------
+Telehealth visits are appropriate for many conditions, including but not limited to:
+- Cold, flu, and minor upper respiratory infections
+- Allergies and sinus conditions
+- Urinary tract infections (UTIs) in adults
+- Minor skin conditions (rash, eczema, acne) — provider must be able to see the area visually
+- Mental health counselling and psychiatric medication management
+- Chronic disease management check-ins (diabetes, hypertension, asthma)
+- Medication refill consultations (see medication refill policy for eligibility restrictions)
+- Post-discharge follow-up for stable patients
+- Nutritional and lifestyle counselling
+- Lab result reviews
+
+CONDITIONS THAT REQUIRE AN IN-PERSON VISIT
+--------------------------------------------
+Telehealth is NOT appropriate for:
+- Medical emergencies — call 911 or go to the nearest Emergency Department
+- Chest pain, severe shortness of breath, or suspected stroke
+- Conditions requiring physical examination findings (e.g., auscultation, palpation)
+- Procedures, injections, or blood draws
+- Children under 2 years of age for acute illness assessments
+- Controlled substance prescription initiation
+- First-time assessments for complex conditions requiring diagnostic workup
+
+TELEHEALTH APPOINTMENT PROCESS
+--------------------------------
+
+1. Book Your Visit
+   Schedule a telehealth appointment through the Patient Portal or by phone.
+   Select "Telehealth / Virtual Visit" as the appointment type.
+
+2. Receive Your Link
+   A secure video link will be sent to your registered email address 24 hours
+   and again 15 minutes before your appointment.
+
+3. Complete Pre-Visit Check-In
+   Complete a brief online check-in form (symptoms, medications, consent) at least
+   30 minutes before your appointment.
+
+4. Join the Visit
+   Click the secure video link from your computer, tablet, or smartphone.
+   No software download is required — the platform runs in your browser.
+   Join 5 minutes early to test your camera and microphone.
+
+TECHNICAL REQUIREMENTS
+-----------------------
+- Device: Computer, laptop, tablet, or smartphone
+- Camera and microphone: Required for video visits; phone-only visits available for
+  audio-only appointments where permitted
+- Internet: Stable broadband connection (minimum 5 Mbps upload/download recommended)
+- Browser: Chrome, Firefox, Safari, or Edge (latest version)
+- Operating System: Windows 10+, macOS 10.14+, iOS 14+, Android 9+
+
+If you experience technical difficulties, call the telehealth support line before or
+during your appointment.
+
+WHAT TO HAVE READY FOR YOUR VISIT
+-----------------------------------
+- A well-lit, private location
+- A list of your current medications and dosages
+- Your blood pressure cuff, glucometer, or thermometer (if monitoring vitals at home)
+- Any photos of skin conditions or visible symptoms you'd like to share
+- Your insurance card (for verification purposes)
+
+PRESCRIPTIONS & MEDICATION REFILLS
+-------------------------------------
+Providers may prescribe or refill certain medications via telehealth, subject to:
+- State law restrictions on telehealth prescribing
+- DEA regulations (controlled substances generally cannot be initiated via telehealth
+  without a prior in-person relationship, except under specific federal waivers)
+- Medication refill requests may be reviewed during telehealth visits provided the
+  medication was previously prescribed by the treating physician and does not require
+  an in-person evaluation (e.g., controlled substances, medications needing lab monitoring)
+
+PRIVACY & SECURITY
+-------------------
+- All telehealth visits use HIPAA-compliant, end-to-end encrypted video platforms.
+- Sessions are never recorded without explicit patient consent.
+- You are responsible for ensuring your location is private during the visit.
+- Do not join a telehealth visit from a public Wi-Fi network if possible.
+
+INSURANCE & BILLING
+--------------------
+- Most major insurance plans cover telehealth visits, though co-pays may differ from
+  in-person visit co-pays.
+- Medicare covers telehealth for established patients and many originating sites.
+- Medicaid telehealth coverage varies by state.
+- Self-pay rates are available — contact our billing team for current rates.
+- Always verify telehealth coverage with your insurer before your visit.
+
+TELEHEALTH STATE REGULATIONS
+------------------------------
+Telehealth regulations vary by state. Our providers are licenced to practise telehealth
+in specific states. At the time of booking, the system will confirm whether your state
+of residence is supported. Patients located outside a supported state cannot receive
+care via telehealth through our platform.

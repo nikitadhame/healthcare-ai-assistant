@@ -1,0 +1,73 @@
+APPOINTMENT SCHEDULING POLICY
+==============================
+(Synthetic document — no real patient data)
+
+PURPOSE
+-------
+This policy outlines the procedures for booking, modifying, and cancelling appointments
+at our healthcare facilities, and sets expectations for patients and staff.
+
+BOOKING AN APPOINTMENT
+-----------------------
+Patients may book appointments through the following channels:
+1. Patient Portal — available 24/7 at the facility website.
+2. Phone — call the scheduling line during business hours (Monday–Friday, 8 AM–6 PM).
+3. In-person — visit the front desk at any facility location.
+4. Telehealth Portal — for virtual consultations, appointments may be booked online.
+
+New patients are required to complete a registration form before their first appointment.
+Please allow 10–15 minutes to complete this form online or at the front desk.
+
+APPOINTMENT TYPES
+-----------------
+- Routine / Preventive: Annual physicals, wellness checks, screenings.
+- Specialist Consultations: Requires a referral from a Primary Care Physician (PCP)
+  in most cases. Contact your PCP first to obtain a referral number.
+- Urgent Care Slots: Same-day or next-day slots reserved for acute but non-emergency
+  conditions. Available on a first-come, first-served basis.
+- Telehealth Consultations: Virtual visits for appropriate conditions (see telehealth guidelines).
+- Follow-up Appointments: Typically scheduled before you leave the facility or at discharge.
+
+WHAT TO BRING TO YOUR APPOINTMENT
+-----------------------------------
+- Government-issued photo ID
+- Current insurance card
+- List of current medications (including dosages)
+- Referral number (if applicable)
+- Completed new-patient forms (if applicable)
+- Co-payment or debit/credit card for applicable fees
+
+CANCELLATION POLICY
+--------------------
+- Please cancel or reschedule at least 24 hours before your scheduled appointment.
+- Cancellations made with less than 24 hours' notice may incur a no-show fee of $25–$50.
+- Three or more consecutive no-shows without notice may result in appointment privileges
+  being suspended pending a review.
+- To cancel, use the Patient Portal, call the scheduling line, or notify the front desk.
+
+RESCHEDULING
+------------
+- Reschedule requests should be made at least 24 hours in advance.
+- Specialist appointments that are cancelled within 24 hours may require a new referral
+  depending on the specialist's policy.
+- Emergency rescheduling (illness, urgent family matters) will be handled case by case;
+  please call the scheduling line as early as possible.
+
+LATE ARRIVALS
+-------------
+- Patients arriving more than 15 minutes late may be asked to reschedule.
+- If waiting room capacity allows, the appointment may proceed at the provider's discretion.
+- Consistently late patients may be flagged for scheduling adjustments.
+
+PRIORITY & WAIT TIMES
+-----------------------
+- Urgent care slots are filled the same morning they open (typically 8 AM).
+- Routine appointments with popular specialists may have wait times of 2–8 weeks.
+- Patients on a cancellation waiting list will be contacted if a slot opens earlier.
+- Priority scheduling is available for patients with acute or time-sensitive diagnoses.
+
+MINORS & GUARDIANSHIP
+----------------------
+- Patients under 18 must be accompanied by a parent or legal guardian for initial visits.
+- A signed consent form is required for procedures involving minors.
+- Emancipated minors may schedule and consent independently with appropriate documentation.
